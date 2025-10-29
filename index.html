@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Режим Полёта — агентство креативных мероприятий</title>
+    <meta name="description" content="Проводим детские и взрослые праздники, выездные смены, тренинги по безопасности семейные клубы, лагерь для детей и взрослых.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Яндекс Карты -->
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=ваш_api_ключ&lang=ru_RU" type="text/javascript"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <!-- Логотип -->
+                <div class="logo">
+                    <a href="#" class="logo__link">
+                        <img src="images/logo.jpg" alt="Режим Полёта" class="logo__img">
+                    </a>
+                </div>
+
+                <!-- Основная навигация -->
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item menu-item">
+                            <a href="#children" class="nav__link">
+                                <span>Детям</span>
+                                <svg class="nav__arrow" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                                    <path d="M9 12L5 8L6.4 6.6L9 9.2L11.6 6.6L13 8L9 12Z" fill="currentColor"/>
+                                </svg>
+                            </a>
+                            <!-- Выпадающее меню для Детям -->
+                            <div class="dropdown-menu children-menu">
+                                <div class="dropdown-menu__content">
+                                    <a href="/children-distribution" class="dropdown-menu__link">Все направления</a>
+                                    <a href="/children-parties" class="dropdown-menu__link">Детские праздники</a>
+                                    <a href="/childrens-club" class="dropdown-menu__link">Детский летний клуб</a>
+                                    <a href="/family-club" class="dropdown-menu__link">Семейный клуб</a>
+                                    <a href="/security-trainings" class="dropdown-menu__link">Академия безопасности</a>
+                                </div>
+                            </div>
+                        </li>
+                        
+                        <li class="nav__item menu-item">
+                            <a href="#adults" class="nav__link">
+                                <span>Взрослым</span>
+                                <svg class="nav__arrow" width="18" height="17" viewBox="0 0 18 17" fill="none">
+                                    <path d="M9 12L5 8L6.4 6.6L9 9.2L11.6 6.6L13 8L9 12Z" fill="currentColor"/>
+                                </svg>
+                            </a>
+                            <!-- Выпадающее меню для Взрослым -->
+                            <div class="dropdown-menu adults-menu">
+                                <div class="dropdown-menu__content">
+                                    <a href="/adult-distribution" class="dropdown-menu__link">Все направления</a>
+                                    <a href="/adult-parties" class="dropdown-menu__link">Праздники</a>
+                                    <a href="/adult-camp" class="dropdown-menu__link">Лагерь для взрослых</a>
+                                </div>
+                            </div>
+                        </li>
+                        
+                        <li class="nav__item">
+                            <a href="/corporate" class="nav__link">Корпорациям</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- Контактная информация -->
+                <div class="header__contacts">
+                    <div class="contact-item">
+                        <img src="images/mingcute_location-fi.svg">
+                        
+                        <a href="https://2gis.ru/volgograd/inside/4644972770892828/firm/70000001091515402" 
+                           target="_blank" class="contact-link">
+                            г. Волгоград, ул. Бакинская д. 8А
+                        </a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <a href="tel:+78442607757" class="contact-link">+7 8442 60-77-57</a>
+                    </div>
+                </div>
+
+                <!-- Социальные сети и кнопка мобильного меню -->
+                <div class="header__social">
+                    <a href="https://t.me/Rezhimpoletatvlg" target="_blank" class="social-link">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <circle cx="16" cy="16" r="15" fill="#EAECE8" stroke="#EAECE8" stroke-width="2"/>
+                            <path d="M22.5 10L9.5 15L13.5 17L18.5 13L15.5 18L20.5 20L22.5 10Z" fill="#353535"/>
+                        </svg>
+                    </a>
+                    
+                    <a href="https://wa.me/79061696861" target="_blank" class="social-link">
+                            <img src="images/vector.svg">
+                    </a>
+
+                    <!-- Кнопка мобильного меню -->
+                    <button class="mobile-menu-toggle" aria-label="Открыть меню">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero__grid">
+        <div class="hero__left">
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    Агентство 
+                    <span class="hero__accent">креативных</span> 
+                    мероприятий
+                </h1>
+                <p class="hero__description">
+                    Организуем детские праздники, детские клубы, тренинги по безопасности, 
+                    взрослые выездные смены и тимбилдинги
+                </p>
+                <a href="#contact" class="btn btn--primary">Бесплатная консультация</a>
+            </div>
+            
+            <!-- Декоративные элементы в левом блоке -->
+            <div class="hero__decor-left-bottom">
+                <img src="images/Vector_50.svg" alt="Декоративный элемент">
+            </div>
+            <div class="hero__decor-left-top">
+                <img src="images/svg_1757574964009.svg" alt="Декоративный элемент">
+            </div>
+        </div>
+        
+        <div class="hero__right">
+            <div class="hero__image">
+                <img src="images/IMG_6457-2_1_1.jpg" alt="Креативные мероприятия">
+            </div>
+            <!-- Декоративные элементы в правом блоке -->
+            <div class="hero__decor-right-left">
+                <img src="images/Group_5.svg" alt="Декоративный элемент">
+            </div>
+            <div class="hero__decor-right-right">
+                <img src="images/Group_4.svg" alt="Декоративный элемент">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Overview Section -->
+<section class="services-overview">
+    <div class="container">
+        <h2 class="services-overview__title">
+            <span class="services-overview__accent">Меняем привычное</span>
+            представление о событиях
+        </h2>
+        
+        <div class="services-overview__grid">
+            <!-- Карточка 1 - Детям -->
+            <div class="service-card service-card--pink">
+                <div class="service-card__border"></div>
+                <div class="service-card__inner">
+                    <div class="service-card__image">
+                        <img src="images/Rectangle_8_1.jpg" alt="Детям">
+                    </div>
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Детям</h3>
+                        <p class="service-card__description">
+                            Квесты, праздники, городские смены, детский клуб и обучающие тренинги
+                        </p>
+                        <div class="service-card__icon">
+                            <img src="images/Group_8.svg" alt="Иконка">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 2 - Взрослым -->
+            <div class="service-card service-card--purple">
+                <div class="service-card__border"></div>
+                <div class="service-card__inner">
+                    <div class="service-card__image">
+                        <img src="images/Rectangle_8_2.jpg" alt="Взрослым">
+                    </div>
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Взрослым</h3>
+                        <p class="service-card__description">
+                            Лагерь-перезагрузка и digital-детокс
+                        </p>
+                        <div class="service-card__icon">
+                            <img src="images/Group_8.svg" alt="Иконка">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 3 - Корпорациям -->
+            <div class="service-card service-card--red">
+                <div class="service-card__border"></div>
+                <div class="service-card__inner">
+                    <div class="service-card__image">
+                        <img src="images/Rectangle_9.jpg" alt="Корпорациям">
+                    </div>
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Корпорациям</h3>
+                        <p class="service-card__description">
+                            Тимбилдинги от 10 человек и корпоративные заезды
+                        </p>
+                        <div class="service-card__icon">
+                            <img src="images/Group_8.svg" alt="Иконка">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Mission Section -->
+<section class="mission">
+    <div class="container">
+        <div class="mission__content">
+            <h2 class="mission__title">
+                <span class="mission__accent">Наша миссия</span> 
+                <span class="mission__text">сделать для вас комплексную организацию больших и маленьких мероприятий</span>
+            </h2>
+            <p class="mission__description">
+                От тех, кто искренне любит своё дело, готов приятно удивлять и дарить яркие эмоции
+            </p>
+        </div>
+        
+        <div class="mission__gallery">
+            <div class="mission__image mission__image--left">
+                <div class="mission__image-inner">
+                    <img src="images/Img_-25-2.jpg" alt="Детские мероприятия">
+                </div>
+                <div class="mission__caption">
+                делаем<br>праздники<br>с душой
+                </div>
+            </div>
+            
+            <div class="mission__image mission__image--center">
+                <div class="mission__image-inner">
+                    <img src="images/photo_2025-05-05_14-.jpg" alt="Мероприятия">
+                </div>
+            </div>
+            
+            <div class="mission__image mission__image--right">
+                <div class="mission__image-inner">
+                    <img src="images/1_117__130.jpg" alt="Корпоративные мероприятия">
+                </div>
+                <div class="mission__vector">
+                    <img src="images/Vector_39.svg" alt="Декоративный элемент">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Happiness Section -->
+<section class="happiness">
+    <div class="container">
+        <div class="happiness__content">
+            <h2 class="happiness__title">
+                <span class="happiness__accent">Счастье</span> - это быть частью вашего праздника
+            </h2>
+            <p class="happiness__description">
+                Мы радуемся вместе с вами, волнуемся за каждую мелочь и по‑настоящему любим то, что делаем.
+            </p>
+        </div>
+
+        <div class="happiness__grid">
+            <!-- Левая колонка -->
+            <div class="happiness__item happiness__item--left">
+                <div class="happiness__image">
+                    <img src="images/Mask_group.png" alt="Наша команда">
+                </div>
+                <div class="happiness__text-overlay happiness__text-overlay--left">
+                    <div class="happiness__text-bg">
+                        <img src="images/Vector_28.svg" alt="Фон текста">
+                    </div>
+                    <div class="happiness__text-content">
+                        15 специалистов<br>в нашей команде
+                    </div>
+                </div>
+            </div>
+
+            <!-- Правая колонка -->
+            <div class="happiness__item happiness__item--right">
+                <div class="happiness__image happiness__image--circle">
+                    <img src="images/Ellipse_9.png" alt="Опыт работы">
+                    <div class="happiness__circle-dash"></div>
+                </div>
+                <div class="happiness__text-overlay happiness__text-overlay--right">
+                    <div class="happiness__text-bg">
+                        <img src="images/Vector_35.svg" alt="Фон текста">
+                    </div>
+                    <div class="happiness__text-content">
+                        &lt;5 лет опыта<br>проведения<br>мероприятий
+                    </div>
+                </div>
+            </div>
+
+            <!-- Центральная колонка -->
+            <div class="happiness__item happiness__item--center">
+                <div class="happiness__video-container">
+                    <div class="happiness__video">
+                        <iframe src="https://kinescope.io/embed/5UDy13QSeAdgXXEGoywmPn?&muted=true&autoplay=true&autopause=false&loop=true" 
+                                
+                                allow="autoplay"
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="happiness__text-overlay happiness__text-overlay--center">
+                        <div class="happiness__text-bg">
+                            <img src="images/svg_1758785319729.svg" alt="Фон текста">
+                        </div>
+                        <div class="happiness__text-content">
+                            98% клиентов приходят<br>по рекомендации
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Details Control Section -->
+<section class="details-control">
+    <div class="container">
+        <!-- Заголовок в круге -->
+        <div class="details-control__header">
+            <div class="details-control__title-bg">
+                <img src="images/Circle_7.svg" alt="Фон заголовка">
+            </div>
+            <h2 class="details-control__title">
+                Каждая деталь<br>
+                мероприятия<br>
+                <span class="details-control__accent">под контролем</span>
+            </h2>
+        </div>
+
+        <!-- Первая строка -->
+        <div class="details-control__row details-control__row--first">
+            <!-- Карточка слева -->
+            <div class="details-control__card">
+                <div class="details-control__card-icon">
+                    <img src="images/Group_30.svg" alt="Иконка">
+                </div>
+                <h3 class="details-control__card-title">Эмоциональный эффект</h3>
+                <p class="details-control__card-description">
+                    Создаём яркие воспоминания, которые останутся с вами на всю жизнь
+                </p>
+            </div>
+
+            <!-- Изображение по центру -->
+            <div class="details-control__image details-control__image--first">
+                <img src="images/image_93_2.jpg" alt="Мероприятие">
+            </div>
+
+            <!-- Карточка справа -->
+            <div class="details-control__card" id="grencard">
+                <div class="details-control__card-icon">
+                    <img src="images/Group_31.svg" alt="Иконка">
+                </div>
+                <h3 class="details-control__card-title">Один бренд — разные форматы</h3>
+                <p class="details-control__card-description">
+                    Детям и взрослым — всё в одном месте и с проверенной командой
+                </p>
+            </div>
+        </div>
+
+        <!-- Вторая строка -->
+        <div class="details-control__row details-control__row--second">
+            <!-- Карточка слева с пунктиром -->
+            <div class="details-control__card details-control__card--dashed">
+                <div class="details-control__card-icon">
+                    <img src="images/Group_71.svg" alt="Иконка">
+                </div>
+                <h3 class="details-control__card-title">Гибкий подход</h3>
+                <p class="details-control__card-description">
+                    Адаптируемся под любую задачу и возраст участников мероприятий
+                </p>
+            </div>
+
+            <!-- Карточка справа -->
+            <div class="details-control__card">
+                <div class="details-control__card-icon">
+                    <img src="images/Group_311.svg" alt="Иконка">
+                </div>
+                <h3 class="details-control__card-title">Надёжная<br>команда</h3>
+                <p class="details-control__card-description">
+                    +5 лет работаем в сфере развлечений, соответствуем ожиданиям клиентов
+                </p>
+            </div>
+        </div>
+
+        <!-- Третья строка -->
+        <div class="details-control__row details-control__row--third">
+            <!-- Карточка слева -->
+            <div class="details-control__card" id="grencard">
+                <div class="details-control__card-icon">
+                    <img src="images/Group_322.svg" alt="Иконка">
+                </div>
+                <h3 class="details-control__card-title">Прозрачные<br>условия</h3>
+                <p class="details-control__card-description">
+                    Безопасные, лицензированные и юридически чистые форматы
+                </p>
+            </div>
+
+            <!-- Квадратное изображение -->
+            <div class="details-control__image details-control__image--square">
+                <img src="images/image_91_1.jpg" alt="Мероприятие">
+            </div>
+
+            <!-- Карточка -->
+            <div class="details-control__card">
+                <div class="details-control__card-icon">
+                    <img src="images/Group_332.svg" alt="Иконка">
+                </div>
+                <h3 class="details-control__card-title">Организация «под ключ»</h3>
+                <p class="details-control__card-description">
+                    Мы берём на себя всю организацию мероприятий: от идеи до фотоотчёта
+                </p>
+            </div>
+
+            <!-- Прямоугольное изображение -->
+            <div class="details-control__image details-control__image--rectangle">
+                <img src="images/image_122.jpg" alt="Мероприятие">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Social Networks Section -->
+<section class="social-networks">
+    <div class="social-networks__bg">
+        <img src="images/svg_1758785349538.svg" alt="Фон">
+    </div>
+    <div class="container">
+        <h2 class="social-networks__title">
+            <span class="social-networks__accent">Присоединяйтесь</span> к нашим<br>
+            социальным сетям
+        </h2>
+        
+        <div class="social-networks__grid">
+            <!-- Первая маленькая карточка -->
+            <div class="social-card social-card--small">
+                <div class="social-card__border"></div>
+                <div class="social-card__inner">
+                    <div class="social-card__image">
+                        <img src="images/Rectangle_8_3.jpg" alt="Пост">
+                    </div>
+                    <div class="social-card__platform">Группа Вконтакте</div>
+                    <div class="social-card__icon social-card__icon--top-right">
+                        <img src="images/svg_1758785365287.svg" alt="Иконка">
+                    </div>
+                    <div class="social-card__stats">
+                        <div class="social-card__stat social-card__stat--likes">
+                            <div class="social-card__stat-icon">
+                                <img src="images/Frame.svg" alt="Лайки">
+                            </div>
+                            <span class="social-card__stat-count">30</span>
+                        </div>
+                        <div class="social-card__stat social-card__stat--views">
+                            <div class="social-card__stat-icon">
+                                <img src="images/Frame-1.svg" alt="Просмотры">
+                            </div>
+                            <span class="social-card__stat-count">2К</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Вторая маленькая карточка -->
+            <div class="social-card social-card--small">
+                <div class="social-card__border"></div>
+                <div class="social-card__inner">
+                    <div class="social-card__image">
+                        <img src="images/Rectangle_5595.jpg" alt="Пост">
+                    </div>
+                    <div class="social-card__platform">Группа Вконтакте</div>
+                    <div class="social-card__icon social-card__icon--top-right">
+                        <img src="images/svg_1758785365287.svg" alt="Иконка">
+                    </div>
+                    <div class="social-card__stats">
+                        <div class="social-card__stat social-card__stat--likes">
+                            <div class="social-card__stat-icon">
+                                <img src="images/Frame.svg" alt="Лайки">
+                            </div>
+                            <span class="social-card__stat-count">30</span>
+                        </div>
+                        <div class="social-card__stat social-card__stat--views">
+                            <div class="social-card__stat-icon">
+                                <img src="images/Frame-1.svg" alt="Просмотры">
+                            </div>
+                            <span class="social-card__stat-count">2К</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Большая карточка -->
+            <div class="social-card social-card--large">
+                <div class="social-card__border"></div>
+                <div class="social-card__inner">
+                    <div class="social-card__image">
+                        <img src="images/Rectangle_5596.jpg" alt="Пост">
+                    </div>
+                    <div class="social-card__platform">Группа Вконтакте</div>
+                    <div class="social-card__icon social-card__icon--top-right">
+                        <img src="images/svg_1758785365287.svg" alt="Иконка">
+                    </div>
+                    <div class="social-card__stats">
+                        <div class="social-card__stat social-card__stat--likes">
+                            <div class="social-card__stat-icon">
+                                <img src="images/Frame.svg" alt="Лайки">
+                            </div>
+                            <span class="social-card__stat-count">30</span>
+                        </div>
+                        <div class="social-card__stat social-card__stat--views">
+                            <div class="social-card__stat-icon">
+                                <img src="images/Frame-1.svg" alt="Просмотры">
+                            </div>
+                            <span class="social-card__stat-count">2К</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Useful Articles Section -->
+<section class="useful-articles">
+    <div class="container">
+        <h2 class="useful-articles__title">
+            <span class="useful-articles__accent">Полезные</span> статьи
+        </h2>
+        
+        <div class="useful-articles__grid">
+            <!-- Карточка 1 -->
+            <div class="article-card">
+                <div class="article-card__image">
+                    <img src="images/ivana_art_36_A_6-yea.png" alt="Праздник в городе">
+                </div>
+                <div class="article-card__content">
+                    <div class="article-card__date">02.09.2025</div>
+                    <h3 class="article-card__title">Праздник в городе: капсулы радости на буднях</h3>
+                    <p class="article-card__description">
+                        Зачем мы устраиваем флешмобы и вечеринки в городе
+                    </p>
+                </div>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="article-card">
+                <div class="article-card__image">
+                    <img src="images/picolo1064_happy_uk_.jpg" alt="Праздник в городе">
+                </div>
+                <div class="article-card__content">
+                    <div class="article-card__date">02.09.2025</div>
+                    <h3 class="article-card__title">Вместе по-настоящему: семейные программы</h3>
+                    <p class="article-card__description">
+                        Почему совместные выходные важнее, чем «мамы в телефоне и дети в мультиках»
+                    </p>
+                </div>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="article-card">
+                <div class="article-card__image">
+                    <img src="images/image_81.jpg" alt="Праздник в городе">
+                </div>
+                <div class="article-card__content">
+                    <div class="article-card__date">02.09.2025</div>
+                    <h3 class="article-card__title">Корпоративы с эффектом включения</h3>
+                    <p class="article-card__description">
+                        Как создать командную атмосферу без банальностей и квестов «в Excel»
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Map Section -->
+<section class="map-section">
+    <div id="map" class="map-container"></div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer__content">
+            <!-- Левая колонка - Адрес и юридическая информация -->
+            <div class="footer__section">
+                <h4 class="footer__title">Адрес</h4>
+                <div class="footer__text">
+                    г. Волгоград,<br>
+                    ул. Бакинская д.8А<br>
+                    2 этаж, ТЦ «Диамант»
+                </div>
+                
+                <h4 class="footer__title footer__title--mt">Юридическая информация</h4>
+                <div class="footer__text">
+                    ИП Андреева Светлана<br>
+                    ИНН: 344113267990<br>
+                    ОГРНИП: 31934430010475
+                </div>
+                
+                <div class="footer__links">
+                    <a href="#" class="footer__link">Политика обработки персональных данных</a>
+                    <a href="#" class="footer__link">Согласие на обработку персональных данных</a>
+                </div>
+            </div>
+
+            <!-- Центральная колонка - Навигация -->
+            <div class="footer__section">
+                <h4 class="footer__title">Навигация</h4>
+                <div class="footer__nav">
+                    <div class="footer__nav-column">
+                        <a href="#" class="footer__link">Главная</a>
+                        <a href="#" class="footer__link">Детям: все направления</a>
+                        <a href="#" class="footer__link">Детские праздники</a>
+                        <a href="#" class="footer__link">Детский летний клуб</a>
+                        <a href="#" class="footer__link">Семейный клуб</a>
+                        <a href="#" class="footer__link">Академия безопасности</a>
+                    </div>
+                    <div class="footer__nav-column">
+                        <a href="#" class="footer__link">Взрослым: все направления</a>
+                        <a href="#" class="footer__link">Праздники для взрослых</a>
+                        <a href="#" class="footer__link">Лагерь для взрослых</a>
+                        <a href="#" class="footer__link">Корпорациям</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Правая колонка - Контакты -->
+            <div class="footer__section">
+                <h4 class="footer__title">Контакты</h4>
+                <div class="footer__contacts">
+                    <a href="tel:+78442607757" class="footer__contact-link">+7 8442 60-77-57</a>
+                    <a href="mailto:rezhimpoletaru@yandex.ru" class="footer__contact-link">rezhimpoletaru@yandex.ru</a>
+                </div>
+                
+                <div class="footer__info">
+                    <div class="footer__schedule">
+                        ТЦ «Диамант»<br>
+                        ВС 10:00–22:00
+                    </div>
+                    
+                    <div class="footer__social-note">
+                        *Instagram (принадлежит компании Meta, призывной экстранистской и запрещенной на территории РФ)
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Нижняя часть футера -->
+        <div class="footer__bottom">
+            <div class="footer__copyright">
+                &copy; Все права защищены, 2025
+            </div>
+            <div class="footer__editor">
+                <a href="https://tilda.cc/ru/madeontilda/" class="footer__editor-link" target="_blank">
+                    Редактор rezhimpoletaru
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="js/menu.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
